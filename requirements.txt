@@ -1,0 +1,11 @@
+tkinter
+heapq
+time
+random
+
+// 8 puzzple game with A* algorithm
+// gui using tkinter
+
+// to run the code first install the libraries mentioned in the requiremnts.txt file 
+// then run the code using pyhton a_star_algo_implementation.pyhton
+
