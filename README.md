@@ -1,1 +1,1 @@
-# 8-puzzle_game
+This project is a python implementation of the classic 8-puzzle game with a Tkinker-based GUI. The game allows you to play manually by clicking titles or let the computer solve it automatically using the A search algorithm with Manhattan distance heuristic.
